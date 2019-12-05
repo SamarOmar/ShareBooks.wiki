@@ -1,0 +1,1 @@
+Clicking on “Register” tab will take the user to the registration form where he can fill in his details and click on “register” button to complete the registration. An error message will appear in the case of clicking on “Register” button while not filling all the details.
