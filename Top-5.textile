@@ -1,0 +1,1 @@
+Clicking on “Top 5” tap will direct the user to the top 5 ordered books.
